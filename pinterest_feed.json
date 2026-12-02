@@ -1,7 +1,7 @@
 {
     "board": "My Typography",
     "board_url": "https://www.pinterest.com/Zernevaa/my-typography/",
-    "updated_at": "2026-12-01T13:48:49+00:00",
+    "updated_at": "2026-12-02T19:46:09+00:00",
     "items": [
         {
             "id": "e1_AfqPShx3pMBtMoqaRn-fGXnCoUxhCOAiMzeac07Ypc8i0963HVs0",
@@ -29,6 +29,15 @@
             "permalink": "https://www.pinterest.com/pin/e1_AfqPShxXNRpuHHiHWCbrPx4sx1Ah4-T49lkN2sDZOJoYbeuUEFs1/",
             "pubDate": "Sat, 03 Oct 2026 04:50:16 GMT",
             "timestamp": 1791003016
+        },
+        {
+            "id": "e1_AfqPShzZD7CUTCkrzt-sUJEeMi67o4873iRxwIxQfmuuY9BF4QvF",
+            "title": "Typography Visual Exploration",
+            "caption": "Koleksi eksplorasi tipografi dan komposisi visual oleh Muhammad Azzam (Zerneva) di board My Typography.",
+            "image_url": "https://i.pinimg.com/736x/a0/e9/8e/a0e98edf65f797109a1f56d94cf62d0b.jpg",
+            "permalink": "https://www.pinterest.com/pin/e1_AfqPShzZD7CUTCkrzt-sUJEeMi67o4873iRxwIxQfmuuY9BF4QvF/",
+            "pubDate": "Sat, 03 Oct 2026 04:49:50 GMT",
+            "timestamp": 1791002990
         },
         {
             "id": "e1_AfqPShxNZl4zDGFvk1Xaa4dcFbpIOweLnbkTXH0_GHeRNXPaS0gp",
@@ -101,15 +110,6 @@
             "permalink": "https://www.pinterest.com/pin/e1_AfqPShzsG7T8WMXjYQNyYoOvZTnpDZXarQjAK8cSTrOm94zMviRv/",
             "pubDate": "Sun, 07 May 2023 11:08:46 GMT",
             "timestamp": 1683457726
-        },
-        {
-            "id": "e1_AfqPShwqcuA_6HlC5G4NOB51e7C6qtlGxMmJIZweftQkk88jUJr0",
-            "title": "Typography Visual Exploration",
-            "caption": "Koleksi eksplorasi tipografi dan komposisi visual oleh Muhammad Azzam (Zerneva) di board My Typography.",
-            "image_url": "https://i.pinimg.com/736x/eb/93/3c/eb933c9142ca5bd8ea46743fae423ed7.jpg",
-            "permalink": "https://www.pinterest.com/pin/e1_AfqPShwqcuA_6HlC5G4NOB51e7C6qtlGxMmJIZweftQkk88jUJr0/",
-            "pubDate": "Fri, 05 May 2023 00:05:56 GMT",
-            "timestamp": 1683245156
         }
     ]
 }
